@@ -9,7 +9,3 @@ An AI-powered restaurant cashier that allows customers to ask questions about th
 - Python
 - OpenAI API
 - MySQL
-
-## Project Status
-
-In development.
